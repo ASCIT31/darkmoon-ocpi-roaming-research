@@ -1,0 +1,13 @@
+{
+  "as_of": "2026-12-08",
+  "specialist": "ocpi-roaming",
+  "qualification_dimensions": {
+    "campaign_state": "completed",
+    "environment": "lab",
+    "functional_qualification": "qualified-on-tested-scope",
+    "evidence_level": "system-reported"
+  },
+  "system_reported_findings": "69",
+  "note": "also 8 earlier (cross-party/GDPR)",
+  "disclaimer": "Four dimensions are independent: a completed campaign on a mock, or an aborted campaign with valid partial observations, is NOT a full qualification. System-reported, not independently verified; counts are per-campaign, not aggregated, not transferred between agents. Full registry: E2E-CAMPAIGNS-PUBLIC.csv (public, redacted)"
+}
